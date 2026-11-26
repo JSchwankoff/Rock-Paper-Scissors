@@ -12,7 +12,8 @@ let getComputerChoice = () => {
 };
 
 let getPlayerChoice = () => {
-    let choice = prompt("Please enter your choice (rock, paper, or scissors):");
+    // let choice = prompt("Please enter your choice (rock, paper, or scissors):");
+    
     if (checkChoice(choice)) {
         return choice;
     } else {
@@ -54,3 +55,13 @@ let playRound = (playerChoice, computerChoice) => {
     return;
 };
 
+const buttons = document.querySelectorAll('button');
+console.log(buttons);
+buttons.forEach((button) => {
+    button.addEventListener('click', (e) => {
+        let playerSelection = e.currentTarget.textContent;
+        let lowerSelection = playerSelection.toLowerCase();
+        console.log(lowerSelection);
+        playRound(lowerSelection, getComputerChoice());
+    });
+});
