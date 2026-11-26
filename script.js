@@ -32,8 +32,11 @@ let checkChoice = (choice) => {
     } else { return false; }
 };
 
-let humanScore = 0;
-let computerScore = 0;
+const humanScoreElem = document.getElementById('human');
+let humanScore = humanScoreElem.textContent;
+
+const compScoreElem = document.getElementById('computer');
+let compScore = compScoreElem.textContent;
 
 let playRound = (playerChoice, computerChoice) => {
     let winner = "";
@@ -44,14 +47,15 @@ let playRound = (playerChoice, computerChoice) => {
         (playerChoice === "paper" && computerChoice === "rock") ||
         (playerChoice === "scissors" && computerChoice === "paper")
     ) {
-        humanScore++;
+        humanScore = String(Number(humanScore) + 1);
+        humanScoreElem.textContent = humanScore;
         winner = `You win! ${playerChoice} beats ${computerChoice}.`;
     } else {
-        computerScore++;
+        compScore = String(Number(compScore) + 1);
+        compScoreElem.textContent = compScore;
         winner = `You lose! ${computerChoice} beats ${playerChoice}.`;
     }
     console.log(`You chose ${playerChoice} and the computer chose ${computerChoice}.`);
-    console.log(`${winner} \n Current score - You: ${humanScore}, Computer: ${computerScore}`);
     return;
 };
 
@@ -61,7 +65,6 @@ buttons.forEach((button) => {
     button.addEventListener('click', (e) => {
         let playerSelection = e.currentTarget.textContent;
         let lowerSelection = playerSelection.toLowerCase();
-        console.log(lowerSelection);
         playRound(lowerSelection, getComputerChoice());
     });
 });
