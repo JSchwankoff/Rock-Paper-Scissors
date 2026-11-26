@@ -1,0 +1,44 @@
+* {
+    margin: 0 auto;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: start;
+    padding-top: 10vh;
+}
+
+.btn {
+    border: 2px solid black;
+    border-radius: 100%;
+    width: 25vw;
+    aspect-ratio: 1 / 1;
+    font-weight: Bolder;
+}
+
+.btn:hover {
+    background: rgb(200, 200, 200);
+}
+
+.results {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.results h2 {
+    font-weight: bold;
+    text-align: center;
+    width: 100vw;
+    margin-bottom: 1rem;
+}
+
+.scores {
+    text-align: center;
+    height: 3rem;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 5px 5px 15px;
+}
