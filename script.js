@@ -60,7 +60,6 @@ let playRound = (playerChoice, computerChoice) => {
 };
 
 const buttons = document.querySelectorAll('button');
-console.log(buttons);
 buttons.forEach((button) => {
     button.addEventListener('click', (e) => {
         let playerSelection = e.currentTarget.textContent;

@@ -1,5 +1,6 @@
 * {
     margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 #container {
@@ -8,6 +9,7 @@
     height: 100vh;
     justify-content: start;
     padding-top: 10vh;
+    background: rgb(188, 116, 230);
 }
 
 .btn {
@@ -16,6 +18,7 @@
     width: 25vw;
     aspect-ratio: 1 / 1;
     font-weight: Bolder;
+    margin: 0 5px;
 }
 
 .btn:hover {
@@ -29,6 +32,10 @@
 }
 
 .results h2 {
+    color: white;
+    /* text-shadow: 2px 2px 2px black; */
+    -webkit-text-stroke: 2px black;
+    font-size: 40px;
     font-weight: bold;
     text-align: center;
     width: 100vw;
@@ -38,7 +45,9 @@
 .scores {
     text-align: center;
     height: 3rem;
-    border: 1px solid black;
+    width: 15vw;
+    border: 2px solid black;
     border-radius: 5px;
     padding: 5px 5px 15px;
+    background: white;
 }
