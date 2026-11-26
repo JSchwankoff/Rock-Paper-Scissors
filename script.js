@@ -54,10 +54,3 @@ let playRound = (playerChoice, computerChoice) => {
     return;
 };
 
-let playGame = () => {
-    for (let i = 0; i < 5; i++) {
-        playRound(getPlayerChoice(), getComputerChoice());
-    };
-};
-
-playGame();
