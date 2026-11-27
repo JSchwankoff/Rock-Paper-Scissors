@@ -12,28 +12,46 @@
     background: rgb(188, 116, 230);
 }
 
+h1 {
+    margin-bottom: 20px;
+    text-align: center;;
+}
+
+.rock {
+    background: url(images/cartoon_rock.png) center / cover no-repeat, #dff3ff;
+}
+
+.paper {
+    background: url(images/cartoon_paper.png) center / cover no-repeat, #fff1d7;
+}
+
+.scissors {
+    background: url(images/cartoon_scissors.png) center / cover no-repeat, #e8f7e0;
+}
+
 .btn {
-    border: 2px solid black;
-    border-radius: 100%;
-    width: 25vw;
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 20vw;
     aspect-ratio: 1 / 1;
     font-weight: Bolder;
-    margin: 0 5px;
+    margin: 0 10px;
+    color: transparent;
 }
 
 .btn:hover {
-    background: rgb(200, 200, 200);
+    border-radius: 100%;
 }
 
 .results {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     margin-top: 2rem;
 }
 
 .results h2 {
     color: white;
-    /* text-shadow: 2px 2px 2px black; */
     -webkit-text-stroke: 2px black;
     font-size: 40px;
     font-weight: bold;
@@ -50,4 +68,5 @@
     border-radius: 5px;
     padding: 5px 5px 15px;
     background: white;
+    margin: 0 15px;
 }

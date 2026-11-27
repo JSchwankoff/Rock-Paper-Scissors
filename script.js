@@ -1,4 +1,3 @@
-console.log("Welcome to Rock-Paper-Scissors!");
 
 let getComputerChoice = () => {
     let choice = Math.floor(Math.random() * 3);
