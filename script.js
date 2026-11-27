@@ -10,17 +10,6 @@ let getComputerChoice = () => {
     }
 };
 
-let getPlayerChoice = () => {
-    // let choice = prompt("Please enter your choice (rock, paper, or scissors):");
-    
-    if (checkChoice(choice)) {
-        return choice;
-    } else {
-        console.log('Please enter a valid choice.');
-        getPlayerChoice();
-    }
-};
-
 let checkChoice = (choice) => {
     if ( 
         (choice.toLowerCase() === 'rock') ||
@@ -36,6 +25,9 @@ let humanScore = humanScoreElem.textContent;
 
 const compScoreElem = document.getElementById('computer');
 let compScore = compScoreElem.textContent;
+
+const h2 = document.querySelector('h2');
+let resultText = document.createElement('h3');
 
 let playRound = (playerChoice, computerChoice) => {
     let winner = "";
@@ -54,13 +46,17 @@ let playRound = (playerChoice, computerChoice) => {
         compScoreElem.textContent = compScore;
         winner = `You lose! ${computerChoice} beats ${playerChoice}.`;
     }
-    console.log(`You chose ${playerChoice} and the computer chose ${computerChoice}.`);
+    resultText.textContent = `You chose ${playerChoice} and the computer chose ${computerChoice}.
+    \n${winner}`;
+    h2.appendChild(resultText);
     return;
 };
 
 const buttons = document.querySelectorAll('button');
 buttons.forEach((button) => {
-    button.addEventListener('click', (e) => {
+    button.addEventListener('click', (e) => {     
+        resultText.textContent = "";
+
         let playerSelection = e.currentTarget.textContent;
         let lowerSelection = playerSelection.toLowerCase();
         playRound(lowerSelection, getComputerChoice());
