@@ -41,6 +41,7 @@ h1 {
 .btn {
     border: 3px solid black;
     border-radius: 10px;
+    transition: border-radius .25s ease;
     width: 20vw;
     aspect-ratio: 1 / 1;
     font-weight: Bolder;
@@ -50,6 +51,10 @@ h1 {
 
 .btn:hover {
     border-radius: 100%;
+}
+
+.btn:active {
+    transform: scale(.95);
 }
 
 .results {
@@ -70,14 +75,15 @@ h1 {
     text-underline-offset: 5px;
 }
 
-h3 {
+.roundText {
     white-space: pre-line;
     font-size: 20px;
     color: black;
     text-wrap: wrap;
     font-weight: 400;
-    margin-top: 10px;
-    text-decoration: none;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100vw;
 }
 
 .scores {
@@ -88,7 +94,13 @@ h3 {
     max-height: 100px;
     border: 2px solid black;
     border-radius: 5px;
-    padding: 5px 5px 15px;
+    padding: 5px 5px 10px;
     background: white;
     margin: 0 15px;
+}
+
+#computer, #human {
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 10px;
 }

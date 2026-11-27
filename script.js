@@ -28,6 +28,7 @@ let compScore = compScoreElem.textContent;
 
 const h2 = document.querySelector('h2');
 let resultText = document.createElement('h3');
+resultText.classList = "roundText";
 
 let playRound = (playerChoice, computerChoice) => {
     let winner = "";
@@ -48,7 +49,7 @@ let playRound = (playerChoice, computerChoice) => {
     }
     resultText.textContent = `You chose ${playerChoice} and the computer chose ${computerChoice}.
     \n${winner}`;
-    h2.appendChild(resultText);
+    h2.after(resultText);
     return;
 };
 
